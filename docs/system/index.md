@@ -6,14 +6,22 @@ Idevance 采用明确的模块职责边界，让讨论、候选成果受理、�
 
 `Goal-chat → Candidate Intake → AI-PM Core → 用户逐项确认 → KB / PC / ProjC`
 
-这是一条有授权门槛的流转路径，不是无条件自动流水线。
+这是一条有授权门槛的流转路径，不是无条件自动流水线。讨论成果可以先独立保留；只有用户明确选择并授权提交的材料才进入 Candidate Intake。
 
 ## 职责边界
 
-- Goal-chat：讨论、主题组织、成果整理。
-- Candidate Intake：候选材料校验、快照保存、受理凭据与审计。
-- AI-PM Core：CUT 创建、管理、确认、冻结与调度。
-- KB / PC / ProjC：消费已确认的 CUT，并按各自职责执行后续处理。
+- **Goal-chat**：讨论、主题组织、成果整理。
+- **Discussion Outputs**：保留事实、结论、假设、方案和未解决问题。
+- **Candidate Intake**：候选材料校验、快照保存、受理凭据与审计。
+- **AI-PM Core**：CUT 创建、管理、确认、冻结与调度。
+- **KB / PC / ProjC**：消费已确认的 CUT，并按各自职责执行后续处理。
+
+## 推荐阅读
+
+- [逻辑架构与信息流](/system/architecture)：从职责层次理解核心信息流。
+- [状态与授权原则](/system/authorization)：区分讨论、提交、受理、创建和确认。
+- [权威资料与技术贡献指南](/system/developer-onboarding)：技术人员查找正式决策、协议和实现证据。
+- [Alpha 阶段说明](/system/alpha)：了解当前文档的能力范围和限制。
 
 ## 设计原则
 
@@ -22,3 +30,5 @@ Idevance 采用明确的模块职责边界，让讨论、候选成果受理、�
 3. **来源可追溯**：候选材料保留原始讨论来源。
 4. **成果独立保留**：Goal 的结果不决定讨论成果是否有保留价值。
 5. **先简单跑通**：1.0 Alpha 优先使用清晰流程和人工 Review，不引入不必要的自动拆分或复杂规则引擎。
+
+本页描述逻辑职责，不定义具体服务部署拓扑或 API 契约。请以[权威资料与技术贡献指南](/system/developer-onboarding)中的来源层级为准。

@@ -3,16 +3,15 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   lang: 'zh-CN',
   title: 'Idevance',
-  description: 'Idevance 系统使用手册',
+  description: 'Idevance 用户指南、核心概念与技术架构说明',
   cleanUrls: true,
   lastUpdated: true,
   themeConfig: {
-    logo: undefined,
-    siteTitle: 'Idevance 使用手册',
+    siteTitle: 'Idevance 文档',
     nav: [
       { text: '使用手册', link: '/guide/' },
       { text: '核心概念', link: '/concepts/' },
-      { text: '系统说明', link: '/system/' }
+      { text: '系统与架构', link: '/system/' }
     ],
     sidebar: {
       '/guide/': [
@@ -20,12 +19,13 @@ export default defineConfig({
           text: '开始使用',
           items: [
             { text: '使用手册总览', link: '/guide/' },
+            { text: '第一次使用', link: '/guide/first-session' },
             { text: '系统定位与使用边界', link: '/guide/overview' },
             { text: '一次完整的工作流程', link: '/guide/workflow' }
           ]
         },
         {
-          text: 'Goal-chat',
+          text: 'Goal-chat 与讨论成果',
           items: [
             { text: '围绕目标开展讨论', link: '/guide/goal-chat' },
             { text: '整理讨论成果', link: '/guide/discussion-outputs' },
@@ -36,7 +36,8 @@ export default defineConfig({
           text: 'AI-PM 与执行',
           items: [
             { text: '审阅与确认 CUT', link: '/guide/cut-review' },
-            { text: '知识与认知更新', link: '/guide/cognition' }
+            { text: '知识与认知更新', link: '/guide/cognition' },
+            { text: '常见疑问与处理方式', link: '/guide/troubleshooting' }
           ]
         }
       ],
@@ -48,16 +49,19 @@ export default defineConfig({
             { text: 'Goal、Conversation 与 Subject', link: '/concepts/goal-conversation-subject' },
             { text: 'Discussion Output', link: '/concepts/discussion-output' },
             { text: 'Candidate Intake', link: '/concepts/candidate-intake' },
-            { text: 'CUT', link: '/concepts/cut' }
+            { text: 'CUT', link: '/concepts/cut' },
+            { text: '术语表', link: '/concepts/glossary' }
           ]
         }
       ],
       '/system/': [
         {
-          text: '系统说明',
+          text: '系统与架构',
           items: [
             { text: '系统边界与职责', link: '/system/' },
+            { text: '逻辑架构与信息流', link: '/system/architecture' },
             { text: '状态与授权原则', link: '/system/authorization' },
+            { text: '权威资料与技术贡献', link: '/system/developer-onboarding' },
             { text: 'Alpha 阶段说明', link: '/system/alpha' }
           ]
         }
