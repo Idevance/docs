@@ -62,6 +62,8 @@ export default defineConfig({
           items: [
             { text: '系统边界与职责', link: '/system/' },
             { text: '逻辑架构与信息流', link: '/system/architecture' },
+            { text: 'SEM 通信协议', link: '/system/sem-protocols' },
+            { text: 'Runner 通信协议', link: '/system/runner-protocols' },
             { text: '状态与授权原则', link: '/system/authorization' },
             { text: '权威资料与技术贡献', link: '/system/developer-onboarding' },
             { text: 'Alpha 阶段说明', link: '/system/alpha' }
