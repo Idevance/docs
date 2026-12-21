@@ -21,16 +21,16 @@ The site is built with [VitePress](https://vitepress.dev/). VitePress is the pub
 
 ## Documentation structure
 
-- `docs/guide/` — task-oriented user and operator guides, organized around how to use Idevance.
-- `docs/concepts/` — definitions and relationships for the system's core concepts.
-- `docs/system/` — system boundaries, responsibilities, authorization principles, and lifecycle/status explanations.
+- `docs/guide/` — task-oriented user and operator guides, including first-use guidance, the end-to-end workflow, and troubleshooting.
+- `docs/concepts/` — definitions and relationships for core concepts, plus a glossary.
+- `docs/system/` — logical architecture, responsibility boundaries, authorization principles, Alpha status, and technical contributor onboarding.
 - `docs/.vitepress/` — site navigation, theme, and VitePress configuration.
 
-The site navigation is intentionally organized around three reader journeys:
+The site navigation is organized around three reader journeys:
 
 1. **使用手册** — learn the system and complete common workflows.
 2. **核心概念** — understand the vocabulary and relationships behind those workflows.
-3. **系统说明** — understand system boundaries, responsibilities, and operating principles.
+3. **系统与架构** — understand module boundaries, authorization, and where technical truth is maintained.
 
 ## Contributing documentation
 
@@ -42,6 +42,7 @@ When adding or changing a page:
 - Link to related concepts and authoritative source material.
 - State the applicable product version/status and avoid unsupported claims.
 - Keep examples consistent with the current Alpha behavior unless explicitly labeled otherwise.
+- Do not redefine a product decision, architecture contract, or cross-repository protocol in this repository.
 
 ## Local development
 
@@ -59,11 +60,11 @@ npm run docs:build
 npm run docs:preview
 ```
 
-The source build is performed by the developer or by the deployment workflow when preparing a site image. GitHub Actions does not build this project.
+The source build can be run locally by a documentation contributor. When preparing a container image, the build is executed by the deployment workflow in `Idevance/deploy`. GitHub Actions does not build this project.
 
 ## Container and deployment boundary
 
-This repository maintains the VitePress source, lockfile, Dockerfile, and Nginx configuration. It defines how the documentation site can be packaged, but it does not own image construction, image publication, or host deployment.
+This repository maintains the VitePress source, lockfile, Dockerfile, and Nginx configuration. It defines how the documentation site can be packaged, but it does not own Docker image construction, image publication, or host deployment.
 
 [Idevance/deploy](https://github.com/Idevance/deploy) is responsible for checking out the exact docs commit, running the Docker build with approved base images, tagging/publishing the image through the approved infrastructure, and deploying it. Deployment details and operational configuration belong in that repository.
 
