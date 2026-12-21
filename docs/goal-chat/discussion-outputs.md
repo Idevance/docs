@@ -54,4 +54,4 @@ Discussion Output 可以被保留，即使它还没有最终结论，也没有�
 
 只有你将 Goal-chat 标记为 Completed 后，才可以选择零项或多项成果，并明确授权 Candidate Handoff。Completed 本身不代表授权；Cancelled 不触发交接。该端到端能力尚未实现。
 
-如果你只是想保存讨论结论，停在成果整理阶段即可。提交方式和提交前检查见[提交候选成果](/guide/candidate-intake)。
+如果你只是想保存讨论结论，停在成果整理阶段即可。提交方式和提交前检查见[提交候选成果](/goal-chat/candidate-intake)。

@@ -30,7 +30,7 @@ Idevance 采用明确的模块职责边界，让讨论、候选成果受理、�
 - [逻辑架构与信息流](/system/architecture)：从职责层次理解核心信息流。
 - [SEM 通信协议](/system/sem-protocols)：SEM 参与的四条协议、一次任务执行的完整通信链与当前状态。
 - [Runner 通信协议](/system/runner-protocols)：Runner 的生命周期、两平台实现对照与实现红线。
-- [状态与授权原则](/system/authorization)：区分讨论、提交、受理、创建和确认。
+- [状态与授权原则](/goal-chat/states-and-authorization)：区分讨论、提交、受理、创建和确认。
 - [权威资料与技术贡献指南](/system/developer-onboarding)：技术人员查找正式决策、协议和实现证据。
 - [Alpha 阶段说明](/system/alpha)：了解当前文档的能力范围和限制。
 

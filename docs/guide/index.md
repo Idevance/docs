@@ -16,9 +16,9 @@
 
 1. [从哪里开始](/guide/starting-point)
 2. [如何使用 Idevance](/guide/how-to-use)
-3. [围绕目标开展讨论](/guide/goal-chat)
-4. [整理讨论成果](/guide/discussion-outputs)
-5. [提交候选成果](/guide/candidate-intake)
+3. [围绕目标开展讨论](/goal-chat/discussion)
+4. [整理讨论成果](/goal-chat/discussion-outputs)
+5. [提交候选成果](/goal-chat/candidate-intake)
 6. [审阅与确认 CUT](/guide/cut-review)
 7. [知识与认知更新](/guide/cognition)
 

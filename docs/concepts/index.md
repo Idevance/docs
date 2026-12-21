@@ -13,10 +13,10 @@
 
 ## 阅读顺序
 
-1. [Goal、Conversation 与 Subject](/concepts/goal-conversation-subject)：理解讨论的组织方式。
-2. [Discussion Output](/concepts/discussion-output)：理解为什么讨论成果可以独立保留。
-3. [Candidate Intake](/concepts/candidate-intake)：理解候选材料如何进入正式入口。
-4. [CUT](/concepts/cut)：理解 AI-PM 管理的工作对象。
+1. [Goal、Conversation 与 Subject](/goal-chat/goal-conversation-subject)：理解讨论的组织方式。
+2. [Discussion Output](/goal-chat/discussion-output)：理解为什么讨论成果可以独立保留。
+3. [Candidate Intake](/goal-chat/candidate-intake-concept)：理解候选材料如何进入正式入口。
+4. [CUT](/goal-chat/cut)：理解 AI-PM 管理的工作对象。
 5. [术语表](/concepts/glossary)：快速查找常见词汇和状态用语。
 
 如果你第一次接触这些概念，建议先读[第一次使用](/guide/first-session)，从实际协作过程理解它们。
