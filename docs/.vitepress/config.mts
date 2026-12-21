@@ -6,7 +6,10 @@ export default defineConfig({
   description: 'Idevance 用户指南、核心概念与技术架构说明',
   cleanUrls: true,
   lastUpdated: true,
-  themeConfig: {
+
+  rewrites: {
+    '/system/authorization': '/goal-chat/states-and-authorization'
+  },  themeConfig: {
     siteTitle: 'Idevance 文档',
     nav: [
       { text: '使用手册', link: '/guide/' },
