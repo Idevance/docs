@@ -1,28 +1,29 @@
 # 使用手册
 
-本手册面向第一次接触 Idevance 的用户，介绍如何围绕一个目标与 AI 协作、整理讨论成果，并在你明确授权后进入后续工作流程。
+本手册从使用者的角度介绍如何使用 Idevance。你可以直接用自然语言提出目标，与 AI 澄清问题、按主题讨论、整理成果，并由自己决定是否进入后续工作。
 
-## 我应该从哪里开始？
+## 从这里开始
 
-- **第一次使用**：阅读[第一次使用：从一个想法开始](/guide/first-session)，了解如何描述目标、澄清问题和保留成果。
-- **了解系统能做什么**：阅读[系统定位与使用边界](/guide/overview)。
-- **了解完整流程**：阅读[一次完整的工作流程](/guide/workflow)。
+- **我想知道具体怎么用**：阅读[如何使用 Idevance](/guide/how-to-use)，跟随一次从提出想法到审阅工作项的完整过程。
+- **我第一次使用**：阅读[第一次使用：从一个想法开始](/guide/first-session)。
+- **我想了解系统能做什么**：阅读[系统定位与使用边界](/guide/overview)。
+- **我想快速了解各阶段**：阅读[一次完整的工作流程](/guide/workflow)。
 
-## 推荐阅读路径
+## 按使用过程阅读
 
-1. [第一次使用](/guide/first-session)
-2. [系统定位与使用边界](/guide/overview)
-3. [一次完整的工作流程](/guide/workflow)
-4. [围绕目标开展讨论](/guide/goal-chat)
-5. [整理讨论成果](/guide/discussion-outputs)
-6. [提交候选成果](/guide/candidate-intake)
-7. [审阅与确认 CUT](/guide/cut-review)
-8. [知识与认知更新](/guide/cognition)
+1. [如何使用 Idevance](/guide/how-to-use)
+2. [围绕目标开展讨论](/guide/goal-chat)
+3. [整理讨论成果](/guide/discussion-outputs)
+4. [提交候选成果](/guide/candidate-intake)
+5. [审阅与确认 CUT](/guide/cut-review)
+6. [知识与认知更新](/guide/cognition)
 
 遇到流程状态不清楚时，查看[常见疑问与处理方式](/guide/troubleshooting)。
 
-## 最重要的使用原则
+## 使用时只需要记住
 
-**讨论不等于批准，成果保留不等于授权，候选受理不等于 CUT 确认。**
+**先讨论和理解，再由你决定是否提交；先审阅具体工作项，再由你逐项确认。**
 
-你可以先和 AI 充分讨论，不必急于批准一个 Goal 或立即创建执行任务。讨论中出现的有价值内容应当被单独整理；只有你明确选择并授权提交的内容，才进入 Candidate Intake。后续 CUT 的创建、确认和调度由 AI-PM 负责。
+你不需要在开始时就掌握 Goal、Subject、Candidate Intake 或 CUT 的内部定义。先把想解决的问题告诉 AI，系统概念会在实际使用过程中逐步出现。
+
+讨论不等于批准，成果保留不等于授权，候选受理不等于 CUT 确认。
