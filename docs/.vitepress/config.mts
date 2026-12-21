@@ -19,6 +19,7 @@ export default defineConfig({
           text: '开始使用',
           items: [
             { text: '使用手册总览', link: '/guide/' },
+            { text: '如何使用 Idevance', link: '/guide/how-to-use' },
             { text: '第一次使用', link: '/guide/first-session' },
             { text: '系统定位与使用边界', link: '/guide/overview' },
             { text: '一次完整的工作流程', link: '/guide/workflow' }
