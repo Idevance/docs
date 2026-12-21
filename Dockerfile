@@ -3,8 +3,11 @@ ARG NODE_IMAGE
 ARG NGINX_IMAGE
 FROM ${NODE_IMAGE} AS build
 WORKDIR /site
-COPY package.json ./
-RUN npm install
+COPY package.json package-lock.json ./
+# npm ci installs exactly what package-lock.json pins. The registry flag carries
+# only the address of the internal npm registry (no credentials) so the build
+# stage resolves dependencies from the internal registry (TB-012 source policy).
+RUN npm ci --registry=http://10.1.1.12:14873/
 COPY . .
 RUN npm run docs:build
 
