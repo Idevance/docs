@@ -13,10 +13,33 @@ export default defineConfig({
     siteTitle: 'Idevance 文档',
     nav: [
       { text: '使用手册', link: '/guide/' },
+      { text: 'Goal-Chat', link: '/goal-chat/' },
       { text: '核心概念', link: '/concepts/' },
       { text: '系统与架构', link: '/system/' }
     ],
     sidebar: {
+      '/goal-chat/': [
+        {
+          text: '使用流程',
+          items: [
+            { text: 'Goal-Chat 总览', link: '/goal-chat/' },
+            { text: '围绕目标开展讨论', link: '/goal-chat/discussion' },
+            { text: '整理讨论成果', link: '/goal-chat/discussion-outputs' },
+            { text: '提交候选成果', link: '/goal-chat/candidate-intake' }
+          ]
+        },
+        {
+          text: '概念与授权',
+          items: [
+            { text: 'Goal、Conversation 与 Subject', link: '/goal-chat/goal-conversation-subject' },
+            { text: 'Discussion Output', link: '/goal-chat/discussion-output' },
+            { text: 'Candidate Intake', link: '/goal-chat/candidate-intake-concept' },
+            { text: 'CUT', link: '/goal-chat/cut' },
+            { text: '认知更新全链路', link: '/goal-chat/cognition-update' },
+            { text: '状态与授权原则', link: '/goal-chat/states-and-authorization' }
+          ]
+        }
+      ],
       '/guide/': [
         {
           text: '开始使用',
@@ -27,14 +50,6 @@ export default defineConfig({
             { text: '第一次使用', link: '/guide/first-session' },
             { text: '系统定位与使用边界', link: '/guide/overview' },
             { text: '一次完整的工作流程', link: '/guide/workflow' }
-          ]
-        },
-        {
-          text: 'Goal-chat 与讨论成果',
-          items: [
-            { text: '围绕目标开展讨论', link: '/guide/goal-chat' },
-            { text: '整理讨论成果', link: '/guide/discussion-outputs' },
-            { text: '提交候选成果', link: '/guide/candidate-intake' }
           ]
         },
         {
@@ -51,10 +66,6 @@ export default defineConfig({
           text: '核心概念',
           items: [
             { text: '概念索引', link: '/concepts/' },
-            { text: 'Goal、Conversation 与 Subject', link: '/concepts/goal-conversation-subject' },
-            { text: 'Discussion Output', link: '/concepts/discussion-output' },
-            { text: 'Candidate Intake', link: '/concepts/candidate-intake' },
-            { text: 'CUT', link: '/concepts/cut' },
             { text: '术语表', link: '/concepts/glossary' }
           ]
         }

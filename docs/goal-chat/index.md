@@ -18,11 +18,12 @@ Goal-Chat 是 AI-PM 内部的一个领域模块（HCI-01 人机交互与目标�
 - [Discussion Output](/goal-chat/discussion-output) — 为什么讨论成果可以独立保留。
 - [Candidate Intake](/goal-chat/candidate-intake-concept) — 候选材料如何进入正式入口。
 - [CUT](/goal-chat/cut) — AI-PM 管理的工作对象。
+- [认知更新全链路](/goal-chat/cognition-update) — 确认之后，CUT 如何进入 KB / PC / ProjC 并被各域独立吸收。
 - [状态与授权原则](/goal-chat/states-and-authorization) — 讨论、保留、提交、受理、创建、确认是不同的授权状态；人工确认不可被隐式替代。
 
 ## 与其他章节的关系
 
 - 后续的审阅与确认：[审阅与确认 CUT](/guide/cut-review)（使用手册）。
-- 确认后的知识 / 认知更新：[知识与认知更新](/guide/cognition)（使用手册）。
+- 确认后的知识 / 认知更新：[认知更新全链路](/goal-chat/cognition-update)（本章）；使用手册视角另见[知识与认知更新](/guide/cognition)。
 - 授权边界说明：本章节只覆盖 Goal-Chat → CUT 链路的授权。认知域（KB / PC / ProjC）的团队与成员授权、执行域（SEM / Runner）的准入与派发授权属于各自独立的授权域，分别见[知识与认知更新](/guide/cognition)、[SEM 通信协议](/system/sem-protocols)与 [Runner 通信协议](/system/runner-protocols)。
 - 系统级职责与架构：[系统边界与职责](/system/)。
