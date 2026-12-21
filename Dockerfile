@@ -1,5 +1,6 @@
-# Both build/runtime base images must come from an approved image source (TB-012).
+# Both base images must come from an approved image source (TB-012).
 ARG NODE_IMAGE
+ARG NGINX_IMAGE
 FROM ${NODE_IMAGE} AS build
 WORKDIR /site
 COPY package.json ./
@@ -7,7 +8,6 @@ RUN npm install
 COPY . .
 RUN npm run docs:build
 
-ARG NGINX_IMAGE
 FROM ${NGINX_IMAGE} AS runtime
 COPY --from=build /site/docs/.vitepress/dist/ /usr/share/nginx/html/
 COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
