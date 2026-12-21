@@ -39,13 +39,23 @@ Goal-chat 是你与 AI 围绕一个目标持续讨论的地方。你可以从不
 
 一个目标可能包含多个相对独立的问题。比如产品设计可能同时涉及用户体验、技术架构和部署。
 
-当主题确实需要独立讨论或回看时，可以使用 Subject 组织。一个 Goal 对应一个 Main Conversation；Subject 用于组织该目标下的主题，不是新的 Goal，也不是执行任务。
+当主题确实需要独立讨论或回看时，可以使用 Subject 组织。一个 Goal-chat 有且只有一个 Main Conversation；Goal-chat 内可以有零个或多个 Goal，以及多个 Subject。Subject 用于组织讨论主题，不是新的 Goal，也不是执行任务。
 
 ### 5. 定期收束
 
 讨论一段时间后，可以要求 AI 整理：
 
 > 请总结目前讨论。分别列出已确认事实、候选方案、方案取舍、风险和反对意见、待验证假设、未解决问题。不要把建议写成我的决定。
+
+## Goal-chat 什么时候结束？
+
+Goal-chat 的生命周期由你决定，状态为 Active、Completed 或 Cancelled。
+
+- **Active**：继续讨论、补充信息和整理成果。
+- **Completed**：本轮讨论完成。之后你可以选择零项或多项已保留 Discussion Outputs，并明确授权交接给 AI-PM。
+- **Cancelled**：取消本轮讨论。历史和此前已明确保留的成果继续存在，但不触发正式交接。
+
+Completed 和 Cancelled 都是终态；若要继续探索，应开始新的 Goal-chat，并在需要时引用旧成果或历史。
 
 ## 什么时候应该结束当前讨论？
 
@@ -56,7 +66,7 @@ Goal-chat 是你与 AI 围绕一个目标持续讨论的地方。你可以从不
 - 方向需要改变，准备重新澄清目标；
 - 只想保留本次讨论，不准备推进执行。
 
-结束一轮讨论不意味着必须提交。你可以保留有价值的内容，之后再继续。
+阶段性收束不等于结束 Goal-chat。只有你明确将 Goal-chat 标记为 Completed 后，才会进入可选的 Candidate Handoff；Completed 本身仍不代表授权提交。你也可以将 Goal-chat 标记为 Cancelled，已保留成果继续存在。
 
 ## Goal 与 Subject 的区别
 
